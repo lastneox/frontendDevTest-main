@@ -1,0 +1,72 @@
+.pdp {
+    padding: 16px;
+}
+
+.pdp__columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+@media (max-width: 900px) {
+    .pdp__columns {
+        grid-template-columns: 1fr;
+    }
+}
+
+.pdp__image {
+    width: 100%;
+    height: 360px;
+    object-fit: contain;
+    background: #f8f8f8;
+    border-radius: 8px;
+}
+.pdp__image--placeholder {
+    display: grid;
+    place-items: center;
+    color: #999;
+}
+
+.pdp__title {
+    margin: 8px 0;
+}
+.pdp__price {
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.pdp__specs {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    gap: 6px 12px;
+    margin: 12px 0 24px;
+}
+.pdp__specs dt {
+    font-weight: 600;
+}
+
+.pdp__actions {
+    display: grid;
+    gap: 12px;
+    max-width: 360px;
+}
+.pdp__field select {
+    width: 100%;
+    padding: 8px 12px;
+}
+.pdp__add {
+    padding: 10px 14px;
+    background: #0070f3;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.pdp__add:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+.pdp__message {
+    margin-top: 4px;
+    color: #0070f3;
+}
